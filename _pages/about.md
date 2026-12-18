@@ -25,6 +25,7 @@ social: false  # includes social icons at the bottom of the page
 <Strong>News</strong>
 
 <ul align="justify">
+  <li>[Dec 2026] Our paper on Fund Regions, Not Tokens: Query-Conditioned Budget Allocation for Extreme KV-Cache Eviction in Vision-Language Models has been accepted for publication at <i>ICLR 2027</i>.</li>
   <li>[Oct 2026] Our paper on Securing large language model agents against multi-turn jailbreaks via evolving intent-risk graphs has been accepted for publication in <i>Information Fusion</i>.</li>
   <li>[Sept 2026] Our paper on FlowLeak: Coverage-Guided Extraction of Dynamic Workflows in LLM-Based Multi-Agent Systems has been accepted for publication at <i>NeurIPS 2026</i>.</li>
   <li>[Sept 2026] Our paper on Dual-Dynamic In-Context Learning for Medical Image Segmentation has been accepted for publication in <i>IEEE Transactions on Medical Imaging</i>.</li>
