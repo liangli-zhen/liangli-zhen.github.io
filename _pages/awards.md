@@ -13,5 +13,5 @@ nav_order: 6
 <li>First Place in the <a href="https://ijcai24.org/competitions-and-challenges/index.html">IJCAI RePSS Challenge Track 2</a>, 2024</li>
 <li>Outstanding Paper Award of Sichuan Province Computer Federation, 2018</li>		
 <li>Best Student Paper Award, International Conference on Simulated Evolution and Learning, 2017</li>
-<li>National Scholarship of China, Ministry of Education of China, 2016, 2014, 2013, 2012 (awarded 4 times in total)</li>
+<li><a href="https://baike.baidu.com/en/item/China%20National%20Scholarship/15335">National Scholarship of China</a>, Ministry of Education of China, 2016, 2014, 2013, 2012 (awarded 4 times in total)</li>
 </ul>
